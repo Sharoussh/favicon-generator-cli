@@ -1,0 +1,4 @@
+node_modules/
+favicons/
+*.log
+.DS_Store

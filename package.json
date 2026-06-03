@@ -1,0 +1,14 @@
+{
+  "name": "favicon-generator-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to generate favicons from text or emoji",
+  "main": "src/generator.js",
+  "bin": {
+    "favicon-gen": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["favicon", "generator", "cli", "svg", "html", "devtools", "frontend"],
+  "license": "MIT"
+}
